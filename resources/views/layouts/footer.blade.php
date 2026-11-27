@@ -1,18 +1,22 @@
 
-{{-- STYLE CSS --}}
+<footer class="footer-copyright">
+    Copyright S1TRM
+</footer>
+
 <style>
-    .footer {
-        position: absolute;
+    .footer-copyright {
+        position: fixed;
         bottom: 0;
-        right: 0;
-        height: 50px;
+        left: 0;
         width: 100%;
-        background-color: aqua;
+        background-color: #00eeee;
+        color: #000;
         text-align: center;
-        line-height: 50px;
+        padding: 14px 0;
+        z-index: 9999;
+    }
+
+    body {
+        padding-bottom: 55px;
     }
 </style>
-{{-- ISI KONTEN --}}
-<div class="footer">
-    <span>Copyright S1TRM</span>
-</div>
